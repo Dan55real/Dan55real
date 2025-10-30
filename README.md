@@ -3,14 +3,5 @@
 <!--
 **Dan55real/Dan55real** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
-Here are some ideas to get you started:
+“I am a learner of the ALX frontend sofware development and I want to revamp my GitHub Profile to make it stand out from the crowd in my job search. This is why I started with software engineering, what I am passionate about and what inspires me:building responsive website. My aim is to be a force in world of programming and that’s why I would like to work on projects that will challenge my professionalism.Please prepare a template I can use, which revamps all the sections of the GitHub profile. Enrich this template with HTML markups and compelling format and make it professional. After finishing, please ask me how you can help me making this template more personalized.
 
-- 🔭 I’m currently working on a website
-- 🌱 I’m currently learning frontend software development
-- 👯 I’m looking to collaborate on many project in my field 
-- 🤔 I’m looking for help with some of my programme languages
-- 💬 Ask me about Data Analysis And Software Dev
-- 📫 How to reach me: oye88real@gmail.com and +234-8149769770
-- 😄 Pronouns: he
-- ⚡ Fun fact: Time is money
--->
